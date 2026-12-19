@@ -7,3 +7,4 @@ soundfile
 librosa
 python-multipart
 huggingface_hub
+starlette>=1.11.0 # not directly required, pinned by Snyk to avoid a vulnerability
